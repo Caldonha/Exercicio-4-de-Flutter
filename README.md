@@ -1,33 +1,35 @@
-# Exercicio 3 de Flutter — Calculadora de IMC
+# Exercicio 4 de Flutter — Lista de Tarefas (Todo)
 
-Este exercício pratica funções, validação e formatação no Flutter Web.
+Este exercício pratica gerenciamento de estado, persistência local e Material 3 no Flutter Web.
 
 ## Objetivo
-Criar uma calculadora que:
-- Receba peso e altura
-- Calcule o IMC usando uma função
-- Mostre o resultado com classificação
-- Valide se os valores são válidos
+Criar uma Lista de Tarefas (Todo) que:
+- Adiciona, edita e exclui tarefas
+- Marca tarefas como concluídas e alterna status
+- Filtra por todas, pendentes e concluídas
+- Persiste dados localmente com `shared_preferences` (no web, usa `localStorage`)
 
 ## Funcionalidades principais
-- Formulário com validação: peso e altura > 0, faixas razoáveis e suporte a vírgula.
-- Botões: `Calcular IMC` e `Limpar`.
-- Exibição do resultado com classificação: Abaixo do peso, Normal, Sobrepeso, Obesidade.
-- Layout responsivo e visual profissional (Material 3).
+- Material 3 com paleta refinada e Google Fonts (`Inter`).
+- Filtro por status com `SegmentedButton` (Todas, Pendentes, Concluídas).
+- Criação/edição via bottom sheets com validação.
+- Cartões de tarefa com animações, menu contextual e feedback via `SnackBar`.
+- Persistência local com `shared_preferences`.
+- Cabeçalho com métricas (total, pendentes, concluídas) e gradiente.
 
 ## Como executar (Web)
 Pré-requisitos: Flutter SDK instalado e navegador (Edge ou Chrome).
 
 1. Instale as dependências:
-   ```bash
-   flutter pub get
-   ```
+ ```bash
+  flutter pub get
+  ```
 2. Executar (Web server):
-   ```bash
-   flutter run -d web-server --web-port 5500
-   ```
+  ```bash
+  flutter run -d web-server --web-port 4321
+  ```
 3. Acesse no navegador:
-   - `http://localhost:5500`
+  - `http://localhost:4321`
 
 ### Caso encontre erro de conexão (AppConnectionException)
 Alguns ambientes bloqueiam o websocket do serviço de debug. Use o modo web-server:
@@ -46,15 +48,15 @@ Abra `http://localhost:5500`. Observação: no dispositivo `web-server`, o debug
 - Parar servidor: `q` no terminal.
 
 ## Estrutura do projeto
-- `lib/main.dart`: calculadora de IMC com formulário, validação e resultado.
+- `lib/main.dart`: Lista de Tarefas com persistência local e UI Material 3.
 - `web/`: arquivos estáticos (HTML, ícones, manifesto).
 - `pubspec.yaml`: dependências e configurações do Flutter.
 
 ## Link do repositório
-`https://github.com/Caldonha/Exercicio-3-de-Flutter.git`
+`https://github.com/Caldonha/Exercicio-4-de-Flutter.git`
 
 ## Observações
-- Este projeto foi adaptado para o Exercício 3: Calculadora de IMC.
+- Este projeto foi adaptado para o Exercício 4: Lista de Tarefas (Todo).
 
 ## Getting Started
 

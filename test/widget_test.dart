@@ -8,7 +8,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:exercicio3/main.dart';
+import 'package:exercicio4/main.dart';
 
 void main() {
   testWidgets('Renderiza título da Calculadora de IMC', (WidgetTester tester) async {
